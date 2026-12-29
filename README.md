@@ -153,10 +153,10 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 
 ## Experience
 
-### National Youth Service Corps (NYSC)
+### Safety Officer (NYSC) | Reliance Chemical Products Ltd.
 `Sep 2025 to Sep 2026` | Nigeria
 
-- Completed one year of national service
+- Completed my National Youth Service Corps year
 
 ### Volunteer, Tech and Development Team | Open Gov Africa
 `Jul 2025 to Mar 2026`

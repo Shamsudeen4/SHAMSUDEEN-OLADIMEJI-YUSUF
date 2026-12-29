@@ -9,7 +9,7 @@
 ![Location](https://img.shields.io/badge/Location-Lagos%2C_Nigeria-065f46?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 <a href="https://portfolio-website-teal-sigma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-047857?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/yusuf-shamsudeen-b89770273"><img src="https://img.shields.io/badge/LinkedIn-Connect-047857?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/yusuf-shamsudeen/"><img src="https://img.shields.io/badge/LinkedIn-Connect-047857?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:yusufshamsudeen77@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-065f46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 ![Followers](https://img.shields.io/github/followers/Shamsudeen4?style=flat-square&color=047857&label=Followers&logo=github)
@@ -136,6 +136,23 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 
 ## Experience
 
+### National Youth Service Corps (NYSC)
+`Sep 2025 to Sep 2026` | Nigeria
+
+- Completed one year of national service
+
+### Volunteer, Tech and Development Team | Open Gov Africa
+`Jul 2025 to Mar 2026`
+
+- Built prototypes of civic tools, including open data portals and civic engagement dashboards
+- Set up repositories, automated build pipelines and secure code review workflows for contributors
+- Added sign-in, logging and error tracking to pilot projects
+
+### Front-End Developer Intern | Dala Innovations
+`Aug 2025`
+
+- Worked with the team on the front end of Dala Note, a note-taking app
+
 ### Front-End Team Lead (Internship) | ToshConsult Inc.
 `Sep 2023 to Dec 2024` | Ilorin, Nigeria
 
@@ -143,16 +160,13 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 - Led development of the company's official website
 - Worked with UI/UX designers and back-end developers to ship responsive web applications
 
-### National Youth Service Corps (NYSC)
-`Sep 2025 to Sep 2026` | Nigeria
-
-- Completed one year of national service
-
 ---
 
 ## Education
 
 **BSc Computer Science, First Class Honours** | Kwara State University, Malete, 2024
+
+CGPA 3.80/4.00, top 1% of the department. Awards: Faculty Honours List, Best Tutor, Undergraduate Research Distinction.
 
 ---
 

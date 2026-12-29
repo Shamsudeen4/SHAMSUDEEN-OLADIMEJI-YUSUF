@@ -20,7 +20,7 @@
 
 ## About
 
-I'm a front-end developer and First Class Computer Science graduate based in Lagos, Nigeria. I build responsive websites and web apps with React, Next.js and Tailwind CSS. From 2022 to 2024 I worked at ToshConsult, where I led front-end work on more than five projects.
+I'm a front-end developer and First Class Computer Science graduate based in Lagos, Nigeria. I build responsive websites and web apps with React, Next.js and Tailwind CSS. From 2023 to 2024 I was front-end team lead on an internship at ToshConsult, where I led work on more than five projects.
 
 I've also completed a 13-week cybersecurity programme with ALX and co-authored research on detecting network attacks. It tests whether stacking a deep learning model on top of XGBoost improves detection. It didn't, and the repository shows how we checked.
 
@@ -136,11 +136,11 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 
 ## Experience
 
-### Associate Front End Developer | ToshConsult Inc.
-`2022 to 2024` | Ilorin, Nigeria
+### Front-End Team Lead (Internship) | ToshConsult Inc.
+`Sep 2023 to Dec 2024` | Ilorin, Nigeria
 
 - Led the front-end team on more than five projects
-- Built the company's official website
+- Led development of the company's official website
 - Worked with UI/UX designers and back-end developers to ship responsive web applications
 
 ### National Youth Service Corps (NYSC)

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">Yusuf Shamsudeen</title>
-  <desc id="d">Front-end developer moving into cybersecurity</desc>
+  <desc id="d">Front-end developer with cybersecurity training</desc>
   <style>
     text { font-family: -apple-system, "Segoe UI", Ubuntu, Helvetica, Arial, sans-serif; text-anchor: middle }
     .name { font-size: 64px; font-weight: 700; fill: #f0fdf4 }
@@ -32,6 +32,6 @@
     <text class="line l1" x="600" y="178">Front-end developer: React, Next.js, Tailwind CSS</text>
     <text class="line l2" x="600" y="178">Machine learning for network intrusion detection</text>
     <text class="line l3" x="600" y="178">Computer Science graduate, Kwara State University</text>
-    <text class="line l4" x="600" y="178">Working towards a career in cybersecurity</text>
+    <text class="line l4" x="600" y="178">Trained in cybersecurity with ALX</text>
   </g>
 </svg>

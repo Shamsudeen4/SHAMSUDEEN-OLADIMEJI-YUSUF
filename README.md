@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Yusuf Shamsudeen, front-end developer moving into cybersecurity" />
+<img src="./assets/header.svg" width="100%" alt="Yusuf Shamsudeen, front-end developer with cybersecurity training" />
 
 <br/><br/>
 
@@ -22,7 +22,7 @@
 
 I'm a front-end developer and First Class Computer Science graduate based in Lagos, Nigeria. I build responsive websites and web apps with React, Next.js and Tailwind CSS. From 2022 to 2024 I worked at ToshConsult, where I led front-end work on more than five projects.
 
-I'm now moving towards cybersecurity and have completed a 13-week ALX programme in it. My first research project there tests whether stacking a deep learning model on top of XGBoost makes network intrusion detection any better. It didn't, and the repository shows how we checked.
+I've also completed a 13-week cybersecurity programme with ALX and co-authored research on detecting network attacks. It tests whether stacking a deep learning model on top of XGBoost improves detection. It didn't, and the repository shows how we checked.
 
 ---
 
@@ -38,7 +38,7 @@ I'm now moving towards cybersecurity and have completed a 13-week ALX programme 
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Node.js, Express, MongoDB" />
 
-**Machine learning**
+**Security research**
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn&theme=dark" alt="Python, PyTorch, scikit-learn" />
 
@@ -162,9 +162,6 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 |:--|:--|:--|
 | [Cybersecurity, 13-week programme](https://savanna.alxafrica.com/certificates/65f2MXNTrJ) | ALX | Apr 2026 |
 | [Foundations of Cybersecurity](https://coursera.org/verify/QQC3V5YJLXW1) | Google on Coursera | Nov 2025 |
-| [AI Fluency: Framework and Foundations](https://academy.claude.com/verify/be2405740e8e455d9aeace2cabb29844) | Claude Academy | Nov 2026 |
-| [Introduction to Agents](https://work.mercor.com/learn/verify/MRC-2026-S9VBZGL4) | Mercor | Sep 2026 |
-| [Professional Foundations](https://savanna.alxafrica.com/certificates/MpCc2T95x7) | ALX | Dec 2025 |
 | Frontend Development | ToshConsult Inc. | 2023 |
 
 ---

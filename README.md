@@ -157,8 +157,8 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shamsudeen4/Shamsudeen4/output/github-stats.svg" height="170" alt="GitHub stats" />
-<img src="https://raw.githubusercontent.com/Shamsudeen4/Shamsudeen4/output/top-langs.svg" height="170" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/Shamsudeen4/SHAMSUDEEN-OLADIMEJI-YUSUF/output/github-stats.svg" height="170" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/Shamsudeen4/SHAMSUDEEN-OLADIMEJI-YUSUF/output/top-langs.svg" height="170" alt="Top languages" />
 
 <br/>
 
@@ -166,6 +166,6 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Shamsudeen4/Shamsudeen4/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+<img src="https://raw.githubusercontent.com/Shamsudeen4/SHAMSUDEEN-OLADIMEJI-YUSUF/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
 
 </div>

@@ -55,6 +55,23 @@ Also: XGBoost, TabNet, pandas, NumPy
 ## Featured Projects
 
 <details open>
+<summary><b>Password Strength and Breach Checker</b> | the password never leaves the browser</summary>
+
+<br/>
+
+A web app that rates how strong a password is, explains why, and checks whether it has appeared in a known data breach.
+
+| | |
+|:--|:--|
+| **Stack** | JavaScript, HTML, CSS, Web Crypto API, zxcvbn, Vercel |
+| **Privacy** | Breach checks use k-anonymity: only the first 5 characters of the password's SHA-1 hash are sent to Have I Been Pwned |
+| **Security** | Content Security Policy, no user input inserted as HTML, no storage or logging of passwords |
+| **Features** | Live strength meter with crack time, tips for weak passwords, passphrase generator using the browser's secure random generator |
+| **Links** | [Live site](https://password-strength-checker-live.vercel.app) and [repository](https://github.com/Shamsudeen4/password-strength-checker) |
+
+</details>
+
+<details>
 <summary><b>Network Intrusion Detection Research</b> | does stacking TabNet with XGBoost help?</summary>
 
 <br/>

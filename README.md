@@ -5,6 +5,7 @@
 <br/><br/>
 
 ![BSc](https://img.shields.io/badge/BSc_Computer_Science-Kwara_State_University-064e3b?style=for-the-badge&logo=googlescholar&logoColor=white)
+![Honours](https://img.shields.io/badge/First_Class-Honours-065f46?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Lagos%2C_Nigeria-065f46?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 <a href="https://portfolio-website-teal-sigma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-047857?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -19,9 +20,9 @@
 
 ## About
 
-I'm a front-end developer and Computer Science graduate based in Lagos, Nigeria. I build responsive websites and web apps with React, Next.js and Tailwind CSS. From 2022 to 2024 I worked at ToshConsult, where I led front-end work on more than five projects.
+I'm a front-end developer and First Class Computer Science graduate based in Lagos, Nigeria. I build responsive websites and web apps with React, Next.js and Tailwind CSS. From 2022 to 2024 I worked at ToshConsult, where I led front-end work on more than five projects.
 
-I'm now moving towards cybersecurity. My first research project there tests whether stacking a deep learning model on top of XGBoost makes network intrusion detection any better. It didn't, and the repository shows how we checked.
+I'm now moving towards cybersecurity and have completed a 13-week ALX programme in it. My first research project there tests whether stacking a deep learning model on top of XGBoost makes network intrusion detection any better. It didn't, and the repository shows how we checked.
 
 ---
 
@@ -142,13 +143,28 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 - Built the company's official website
 - Worked with UI/UX designers and back-end developers to ship responsive web applications
 
+### National Youth Service Corps (NYSC)
+`Sep 2025 to Sep 2026` | Nigeria
+
+- Completed one year of national service
+
 ---
 
 ## Education
 
-| Qualification | Institution | Year |
+**BSc Computer Science, First Class Honours** | Kwara State University, Malete, 2024
+
+---
+
+## Certifications
+
+| Certificate | Issued by | Date |
 |:--|:--|:--|
-| BSc Computer Science | Kwara State University, Malete | 2024 |
+| [Cybersecurity, 13-week programme](https://savanna.alxafrica.com/certificates/65f2MXNTrJ) | ALX | Apr 2026 |
+| [Foundations of Cybersecurity](https://coursera.org/verify/QQC3V5YJLXW1) | Google on Coursera | Nov 2025 |
+| [AI Fluency: Framework and Foundations](https://academy.claude.com/verify/be2405740e8e455d9aeace2cabb29844) | Claude Academy | Nov 2026 |
+| [Introduction to Agents](https://work.mercor.com/learn/verify/MRC-2026-S9VBZGL4) | Mercor | Sep 2026 |
+| [Professional Foundations](https://savanna.alxafrica.com/certificates/MpCc2T95x7) | ALX | Dec 2025 |
 | Frontend Development | ToshConsult Inc. | 2023 |
 
 ---

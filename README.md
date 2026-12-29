@@ -156,8 +156,8 @@ Front-end components for buying data, paying electricity bills and renewing TV s
 ### Safety Officer (NYSC) | Reliance Chemical Products Ltd.
 `Sep 2025 to Sep 2026` | Nigeria
 
-- Carried out safety inspections and risk assessments, and reported and investigated incidents
-- Gave staff safety briefings, checked protective equipment and chemical storage, and kept safety records
+- Inspected contractors’ protective equipment, safety harnesses and scaffolding at a silicate factory with two furnaces
+- Completed daily checklists for forklifts and tools, gave safety briefings, and reported and investigated incidents
 
 ### Volunteer, Tech and Development Team | Open Gov Africa
 `Jul 2025 to Mar 2026`
